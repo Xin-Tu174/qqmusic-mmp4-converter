@@ -1,5 +1,10 @@
 # qqmusic-mmp4-converter
 
+[![Release](https://img.shields.io/github/v/release/Xin-Tu174/qqmusic-mmp4-converter?label=release&color=blue)](https://github.com/Xin-Tu174/qqmusic-mmp4-converter/releases/latest)
+[![Download](https://img.shields.io/badge/download-win64%20zip-2ea44f)](https://github.com/Xin-Tu174/qqmusic-mmp4-converter/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-lightgrey)](#使用前提)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 把 QQ 音乐下载的加密音频（`.mmp4` / `.mgg` / `.mflac`）批量转成标准 MP3。
 
 **下载即用**：下载 Release 里的 zip → 解压 → 双击 `QQMusicMP3.exe`。不需要安装 Python、不需要另外装 FFmpeg。
