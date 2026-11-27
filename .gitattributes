@@ -1,0 +1,17 @@
+# 统一按 LF 入库，避免 Windows 换行符噪声
+* text=auto eol=lf
+
+# 二进制
+*.exe   binary
+*.ico   binary
+*.png   binary
+
+# PowerShell 脚本保持 CRLF（Windows 上直接可执行）
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# 语言标记
+*.py    linguist-language=Python
+*.cs    linguist-language=C#
+*.ps1   linguist-language=PowerShell

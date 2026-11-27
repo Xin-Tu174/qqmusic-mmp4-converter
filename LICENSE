@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 QQMusicMP3 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-party components
+======================
+
+1. qmunlock (decryption algorithm reference implementation)
+   https://github.com/mary20050520/qmunlock
+   License: MIT
+   Files: vendor/qmunlock/**
+
+2. FFmpeg 8.0.1 (audio transcoding), custom build with libmp3lame
+   https://ffmpeg.org/
+   License: LGPL v2.1+ (this build uses --disable-gpl --disable-nonfree);
+            libmp3lame is LGPL v2.0+
+   Files: bin/ffmpeg.exe, bin/COPYING.LAME, bin/FFMPEG-SOURCE.txt
+   Source and exact build flags: see bin/FFMPEG-SOURCE.txt
+
+3. Python runtime, Tcl/Tk (bundled by PyInstaller)
+   https://www.python.org/  https://www.tcl.tk/
+   Licenses: PSF License, Tcl/Tk License
+
+This tool performs local format conversion only. It does not download,
+distribute, or bypass any paywall. Decryption keys are obtained through the
+user's own logged-in QQ Music client on the user's own machine.

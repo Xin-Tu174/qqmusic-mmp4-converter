@@ -1,0 +1,53 @@
+FFmpeg binary provenance / 二进制来源说明
+=========================================
+
+File:      bin/ffmpeg.exe
+Version:   ffmpeg 8.0.1 (built with gcc 16.2.0, static, x86_64 mingw32 cross-compile)
+
+License status
+--------------
+This build is configured with:
+
+    --disable-gpl --disable-nonfree --enable-libmp3lame
+
+so it is distributed under the **LGPL v2.1 or later** (not GPL).
+libmp3lame (LAME) is LGPL v2.0+; see bin/COPYING.LAME.
+FFmpeg is LGPL v2.1+; see https://ffmpeg.org/legal.html and
+https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/COPYING.LGPLv2.1
+
+Build configuration (verbatim)
+------------------------------
+--disable-debug --disable-doc --disable-ffplay --disable-ffprobe --disable-network
+--disable-autodetect --disable-everything --disable-gpl --disable-nonfree
+--disable-shared --enable-static --enable-small --enable-ffmpeg --enable-avcodec
+--enable-avformat --enable-avfilter --enable-swresample --enable-libmp3lame
+--enable-protocol=file --enable-demuxer='ogg,flac,mp3,mov' --enable-muxer=mp3
+--enable-decoder='flac,vorbis,mp3,aac,alac,ac3,eac3' --enable-encoder=libmp3lame
+--enable-parser='flac,vorbis,mpegaudio,aac,ac3' --enable-filter='aresample,anull'
+--target-os=mingw32 --arch=x86_64 --enable-cross-compile
+--cross-prefix=x86_64-w64-mingw32- --enable-w32threads --disable-x86asm
+
+How to obtain the corresponding source
+--------------------------------------
+This exact binary is shipped as a build artifact of the qmunlock project:
+  https://github.com/mary20050520/qmunlock
+  path: desktop/src-tauri/resources/ffmpeg/windows-x64/ffmpeg.exe
+
+FFmpeg source (version 8.0.1):
+  https://ffmpeg.org/download.html  /  https://github.com/FFmpeg/FFmpeg/releases/tag/n8.0.1
+LAME source:
+  https://lame.sourceforge.io/
+
+To rebuild an equivalent binary:
+  1) cross-compile LAME for x86_64-w64-mingw32 into a prefix directory
+  2) run FFmpeg's ./configure with the flags above (adding
+     --extra-cflags=-I<lame-prefix>/include
+     --extra-ldflags=-L<lame-prefix>/lib -static)
+  3) make
+
+Replacing the binary
+--------------------
+You may replace bin/ffmpeg.exe with any FFmpeg build that provides the
+libmp3lame encoder; the application only invokes:
+
+    ffmpeg -i <input> -vn -ac 2 -ar 48000 -c:a libmp3lame -b:a <bitrate> <output.mp3>

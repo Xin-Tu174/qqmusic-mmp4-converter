@@ -1,0 +1,26 @@
+# 构建产物
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# 运行期生成
+work/
+settings.json
+cli.log
+diag.txt
+*.log
+
+# 编辑器和系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# 由 build.ps1 / csc 生成的编译产物
+bin/qqdec.exe
+
+# �� token �߱� workflow scope �������
+.github/workflows/
+
