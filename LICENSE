@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 QQMusicMP3 contributors
+Copyright (c) 2026 Xin-Tu174
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,28 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party components
-======================
-
-1. qmunlock (decryption algorithm reference implementation)
-   https://github.com/mary20050520/qmunlock
-   License: MIT
-   Files: vendor/qmunlock/**
-
-2. FFmpeg 8.0.1 (audio transcoding), custom build with libmp3lame
-   https://ffmpeg.org/
-   License: LGPL v2.1+ (this build uses --disable-gpl --disable-nonfree);
-            libmp3lame is LGPL v2.0+
-   Files: bin/ffmpeg.exe, bin/COPYING.LAME, bin/FFMPEG-SOURCE.txt
-   Source and exact build flags: see bin/FFMPEG-SOURCE.txt
-
-3. Python runtime, Tcl/Tk (bundled by PyInstaller)
-   https://www.python.org/  https://www.tcl.tk/
-   Licenses: PSF License, Tcl/Tk License
-
-This tool performs local format conversion only. It does not download,
-distribute, or bypass any paywall. Decryption keys are obtained through the
-user's own logged-in QQ Music client on the user's own machine.

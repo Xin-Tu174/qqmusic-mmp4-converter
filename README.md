@@ -115,10 +115,10 @@ build.ps1          一键构建脚本
 
 ## 许可
 
-[MIT](LICENSE)。内含第三方组件：
+本项目代码以 [MIT](LICENSE) 发布。发行包内含第三方二进制，各自遵循其原许可证：
 
 - [qmunlock](https://github.com/mary20050520/qmunlock) —— musicex 格式与密钥推导（MIT）
 - [FFmpeg](https://ffmpeg.org/) 8.0.1 —— LGPL v2.1+ 构建（`--disable-gpl --disable-nonfree`），含 libmp3lame（LGPL v2.0+）
 - Python / Tcl-Tk 运行时（PyInstaller 打包）
 
-各组件的许可证与源码获取方式见 [LICENSE](LICENSE) 与 [bin/FFMPEG-SOURCE.txt](bin/FFMPEG-SOURCE.txt)。
+完整声明见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)，FFmpeg 构建参数与源码获取方式见 [bin/FFMPEG-SOURCE.txt](bin/FFMPEG-SOURCE.txt)。
